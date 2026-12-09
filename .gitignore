@@ -1,0 +1,18 @@
+# Database backups, archived logs, generated files
+storage/*
+!storage/.htaccess
+!storage/index.html
+
+# Uploaded clinic logos (logo_<timestamp>.png); the default logo_clinique.png stays
+assets/img/logo_*.png
+!assets/img/logo_clinique.png
+
+# PHPMailer files are copied manually (see includes/phpmailer/LISEZ-MOI.txt)
+includes/phpmailer/*.php
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

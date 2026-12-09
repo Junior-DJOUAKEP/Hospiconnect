@@ -1,0 +1,5 @@
+Copiez ici les 3 fichiers de PHPMailer (dossier "src" du ZIP PHPMailer) :
+  Exception.php
+  PHPMailer.php
+  SMTP.php
+Sans eux, l'application utilise mail() natif, qui ne fonctionne en général pas sous XAMPP.
